@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <AssemblyName>DualShockTools</AssemblyName>
+    <RootNamespace>DualShockTools</RootNamespace>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <Version>2.27.0</Version>
+    <Product>DualShock Calibration Tools</Product>
+    <AssemblyTitle>DualShock Calibration Tools</AssemblyTitle>
+    <Description>Windows Forms port of DualShock Tools - calibration utility for DualShock 4, DualSense, DualSense Edge and VR2 controllers.</Description>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+</Project>

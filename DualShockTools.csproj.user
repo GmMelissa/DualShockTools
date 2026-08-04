@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <Compile Update="Core\UI\StickDial.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Forms\CalibrationHistoryForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\CenterCalibrationForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\DevicePickerForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\FinetuneForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\FlashProgressForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\InfoForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\QuickTestForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\RangeCalibrationForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
